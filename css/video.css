@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body.video-page-body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #000;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), 
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 2rem 2rem;
+    background-attachment: fixed;
+    font-family: 'Inter', sans-serif;
+    color: #DC2626;
+    padding-top: 0;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #111827;
+}
+::-webkit-scrollbar-thumb {
+    background: #DC2626;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #EF4444;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.standalone-section {
+    min-height: 100vh;
+    padding: 4rem 15px;
+}
+
+.section-heading {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #ffffff;
+}
+
+.glass-card {
+    background: rgba(17, 17, 17, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(220, 38, 38, 0.2);
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 2rem;
+}
+
+.video-card {
+    padding: 1.5rem;
+}
+
+.video-card h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.video-card p {
+    color: #cccccc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-top: 1rem;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.video-wrapper video,
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.back-button-container {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.second-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    border: 2px solid #DC2626;
+    color: #DC2626;
+}
+
+.second-btn:hover {
+    background-color: #DC2626;
+    color: #000;
+}
+
+footer {
+    padding: 1.5rem 15px; 
+    border-top: 1px solid rgba(220, 38, 38, 0.2);
+    color: #888888;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+.socials-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.icon-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: transparent;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    width: 44px;
+}
+
+.icon-link i {
+    font-size: 1.5rem;
+    color: #888888;
+    transition: color 0.4s ease;
+    min-width: 24px;
+    text-align: center;
+}
+
+.label {
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #000;
+    margin-left: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.1s;
+}
+
+.icon-link:hover {
+    width: 170px;
+    background-color: #DC2626;
+    box-shadow: 0 0 15px #DC2626;
+}
+
+.icon-link.instagram:hover { 
+    width: 140px; 
+}
+.icon-link.linkedin:hover { 
+    width: 160px; 
+}
+
+.icon-link:hover i {
+    color: #000;
+}
+
+.icon-link:hover .label {
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .video-grid {
+        grid-template-columns: 1fr; 
+        gap: 1.5rem;
+    }
+    .standalone-section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    .section-heading {
+        font-size: 2rem;
+    }
+}
